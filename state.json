@@ -1,10 +1,14 @@
 {
-  "fail": 16,
+  "fail": 0,
   "seen": {
     "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai | 01:30PM": true,
     "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai | 04:45PM": true,
     "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai | 08:00PM": true,
     "Cinepolis BSR Mall OMR, Thoraipakkam, Chennai | 11:15PM": true,
+    "EGA Cinemas (RGB LASER | Dolby Audio | Couple Sofa), Kilpauk, Chennai | 06:00AM": true,
+    "EGA Cinemas (RGB LASER | Dolby Audio | Couple Sofa), Kilpauk, Chennai | 08:00PM": true,
+    "EGA Cinemas (RGB LASER | Dolby Audio | Couple Sofa), Kilpauk, Chennai | 09:30AM": true,
+    "EGA Cinemas (RGB LASER | Dolby Audio | Couple Sofa), Kilpauk, Chennai | 11:30PM": true,
     "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai | 01:00PM": true,
     "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai | 04:25PM": true,
     "HDFC Millennia PVR Escape-Express Avenue Mall, Chennai | 07:50PM": true,
@@ -20,6 +24,7 @@
     "INOX The Marina Mall OMR, Egatoor, Chennai | 11:45PM": true,
     "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai | 08:00PM": true,
     "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai | 09:30AM": true,
+    "Kamala Cinemas 4K RGB Laser Dolby, Vadapalani, Chennai | 11:35PM": true,
     "PVR Aerohub, Chennai (Audi 3-All New 3D Projection) | 01:00PM": true,
     "PVR Aerohub, Chennai (Audi 3-All New 3D Projection) | 04:35PM": true,
     "PVR Aerohub, Chennai (Audi 3-All New 3D Projection) | 08:10PM": true,
@@ -39,7 +44,14 @@
     "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai | 04:20PM": true,
     "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai | 06:00AM": true,
     "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai | 11:30PM": true,
-    "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai | 12:50PM": true
+    "Sangam Cinemas (4K RGB Laser Dolby Atmos 64CH | Couple Sofa), Kilpauk, Chennai | 12:50PM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 01:50PM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 05:10PM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 07:10AM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 08:00PM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 10:00AM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 10:30AM": true,
+    "Seven Screen's Cinemas, Kilambakkam, Chennai | 11:20PM": true
   },
   "v": 2
 }
